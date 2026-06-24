@@ -1,0 +1,314 @@
+🟦 Contoso IT Help Desk Knowledge Base (Internal)
+
+Audience: All employees and contractors
+ Owner: Contoso IT Help Desk
+ Purpose: Self-service guide for common IT issues
+ Confidentiality: Internal only
+
+Support:
+
+IT Portal
+Email: ithelp@contoso.com
+Ext: 4357
+📌 TL;DR (First Aid Fix)
+
+Try this before logging a ticket:
+
+Restart app
+Restart device
+Sign out → Sign in
+Use web version
+Switch network
+Disconnect/reconnect VPN
+1. About This KB
+✅ What this is
+Practical troubleshooting guide
+Common issue resolution steps
+Ticketing guidance
+❌ What this is not
+Policy/legal document
+Support for personal devices
+Guarantee of resolution
+2. Support Scope
+✅ Supported
+Identity & Sign-in
+Microsoft 365 (Outlook, Teams, OneDrive, SharePoint)
+Managed Windows devices
+Network (Wi-Fi, VPN)
+Security (MFA, phishing)
+Access requests
+❌ Not Supported
+Personal devices
+Home router config
+Non-work apps
+Requests without approval
+3. How to Ask for Help
+🧠 Self-Service Mindset
+
+Try basic fixes first:
+
+Restart app/device
+Re-login
+Use web version
+Check internet
+📋 Good Ticket Template
+Plain Text
+What: What you were doing
+
+Issue: What went wrong
+
+Error: Exact message
+
+When: Start time
+
+Impact: Blocked?/Not blocked
+
+Tried: Steps already taken
+
+``
+
+Show more lines
+4. Priority Model
+Priority	ScenarioP1 – Critical	Org-wide outage / security incident
+P2 – High	User completely blocked
+P3 – Normal	Workaround available
+P4 – Low	Queries / minor requests
+5. Identity & Password Issues
+Common Problems
+❌ Incorrect Password
+Check keyboard layout
+Use password manager
+Wait after reset
+🔒 Account Locked
+Wait or reset password
+Contact IT if stuck
+⚠️ Sign-in Error
+Try incognito
+Switch browser
+Restart device
+6. MFA (Multi-Factor Authentication)
+💡 Concept
+Password + Device (phone/app)
+Common Issues
+Problem	FixNo prompt	Check notifications, open app
+New phone	Re-register MFA
+Lost phone	Contact IT immediately
+Suspicious approval	Treat as security incident
+7. SSPR (Password Reset)
+Register First
+Add 2+ methods (phone, app, email)
+Reset Flow
+Click Forgot Password
+Verify identity
+Set new password
+8. Microsoft 365 Issues
+Symptoms
+“Unlicensed product”
+“Access denied”
+Sign-in loops
+Fix
+Sign out → Sign in
+Restart device
+IT may reassign license
+9. Device Troubleshooting
+Slow Laptop
+Restart
+Close heavy apps
+Check updates
+Won’t Start
+Check power
+Force restart
+Peripheral Issues
+Reconnect device
+Change port
+Re-pair Bluetooth
+10. Windows Best Practices
+
+✅ Restart regularly (not just sleep)
+ ✅ Install updates
+
+11. BitLocker Recovery
+Why it appears
+Hardware/BIOS changes
+Fix
+Retrieve key from recovery portal
+Match Key ID
+12. Mobile Devices
+Setup
+Install Company Portal
+Sign in
+Install Outlook/Teams
+Common Issue
+“Device must be compliant” → Fix in Company Portal
+13. Network & DNS
+Quick Fix
+Restart device
+Reconnect network
+Test without VPN
+14. VPN Troubleshooting
+Checklist
+Check internet
+Restart VPN
+Re-login
+Common Errors
+Error	FixAuth failed	Re-login + MFA
+Slow	Close bandwidth-heavy apps
+15. Outlook Issues
+Not Syncing
+Restart Outlook
+Test Outlook Web
+Search Not Working
+Restart
+Use web workaround
+16. Calendar & Groups
+Fixes
+Time zone mismatch → sync settings
+Cannot see availability → request sharing
+17. Storage Issues
+Mailbox Full
+Delete junk
+Remove large attachments
+OneDrive Full
+Clean recycle bin
+Remove duplicates
+18. Teams Troubleshooting
+Slow / Frozen
+Restart Teams
+Restart laptop
+Audio Issues
+Check device selection
+Run test call
+Camera Issues
+Close other apps
+Check permissions
+19. Teams Calling
+Issue	FixNo dial pad	License missing
+Poor call quality	Check network/headset
+20. Meeting Rooms
+Common Issues
+Screen frozen → restart console
+Cannot share → check input
+21. OneDrive
+Sync Issues
+Pause/resume
+Re-login
+File Recovery
+Use recycle bin
+Version history
+22. SharePoint
+Access Denied
+Request permission
+Best Practice
+Share links, not attachments
+23. Printing
+Restart printer
+Check network
+Clear queue
+24. Displays & Docking
+Monitor not detected
+Reconnect cable
+Use Win + P
+Dock Issues
+Power-cycle dock
+25. Software Requests
+Include:
+Name + version
+Business need
+Approval
+26. Browser Issues
+Fix
+Ctrl + F5
+Incognito mode
+Clear cache
+27. Security
+Phishing Signs
+Urgency
+Suspicious links
+Action
+Don’t click
+Report immediately
+28. Lost / Stolen Device
+
+🚨 Treat as urgent
+
+Contact IT
+Change password
+Provide last location
+29. Access Requests
+
+Include:
+
+Resource link
+Purpose
+Approver
+30. External Sharing
+
+✅ Business justification required
+ ✅ Provide duration + owner
+
+31. New Hire Checklist
+Sign in device
+Setup MFA
+Test Outlook/Teams
+Sync OneDrive
+32. Offboarding
+Manager raises ticket
+Transfer ownership
+Return device
+33. Travel Checklist
+
+✔ MFA working
+ ✔ VPN working
+ ✔ Updates installed
+
+34. Hardware Requests
+Accessories (headsets, monitors)
+Device replacement
+35. Data Backup
+
+✅ Store files in OneDrive/SharePoint
+ ❌ Avoid local-only storage
+
+36. Accessibility
+Narrator, Magnifier
+Live captions
+Immersive Reader
+37. Common Errors
+Error	FixAuthentication failed	Re-login + restart
+Access denied	Request permission
+Unlicensed product	Re-sign in
+Device not compliant	Fix in Company Portal
+38. Ticket Templates
+VPN Issue
+Plain Text
+Summary: VPN auth fails
+
+Started: Time
+
+Impact: Blocked
+
+Error: Message
+
+Tried: Steps
+
+
+
+Show more lines
+Teams Audio
+Plain Text
+Summary: Mic not working
+
+Tried: Restart, device switch
+
+Impact: Cannot speak
+
+Show more lines
+39. Glossary
+Term	MeaningMFA	Extra security layer
+SSPR	Self password reset
+VPN	Secure remote connection
+OneDrive	Personal files
+SharePoint	Team files
+40. Feedback
+
+Help improve this KB → Share feedback with IT Help Desk
